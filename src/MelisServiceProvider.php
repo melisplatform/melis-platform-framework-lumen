@@ -176,7 +176,7 @@ class MelisServiceProvider
      * @param Request|null $request
      * @return false|string
      */
-    public function getLumenContent(Request $request = null)
+    public function getLumenContent(?Request $request = null)
     {
         return $this->getLumenApp()->dispatch($request)->getContent();
     }
